@@ -6,38 +6,51 @@
   <meta name="description" content="試教影片分析平台的服務入口與收件狀態。">
   <meta name="color-scheme" content="light">
   <title>試教影片分析平台</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=2">
   <script type="module" src="./intake.mjs"></script>
 </head>
 <body>
-  <main>
-    <header>
-      <p class="eyebrow">教甄試教</p>
-      <h1>試教影片分析平台</h1>
-      <p class="intro">供參與者提交試教影片，並取得教學流程、教師行為與改進方向的分析回饋。</p>
-    </header>
-    <section aria-labelledby="status-title">
-      <h2 id="status-title">尚未開放收件</h2>
-      <p>登入、上傳及背景分析功能仍在驗證中。開放後，請從本頁登入並確認使用須知，再提交影片。</p>
-    </section>
-    <section aria-labelledby="video-specs">
-      <h2 id="video-specs">可先準備的影片規格</h2>
-      <dl>
-        <div><dt>檔案格式</dt><dd>MP4 或 MOV</dd></div>
-        <div><dt>解析度</dt><dd>至少 720p</dd></div>
-        <div><dt>單檔大小</dt><dd>最多 1.8 GB</dd></div>
-        <div><dt>影片長度</dt><dd>建議約 10–15 分鐘</dd></div>
-      </dl>
-    </section>
-    <section aria-labelledby="intake-title">
-      <h2 id="intake-title">上傳表單預覽</h2>
-      <p>可用虛構資料試填。此頁只在瀏覽器檢查必填欄位，不會送出或保存資料；以下同意項目是預覽。</p>
-      <form autocomplete="off">
-        <div id="preview-fields"></div>
-        <button type="button" disabled>檢查填寫</button>
-        <p role="status"></p>
-      </form>
-    </section>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="./">試教影片分析平台</a>
+      <nav aria-label="頁面導覽">
+        <a href="#intake">上傳表單</a>
+        <a href="#requirements">影片規格</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <p class="status">尚未開放收件</p>
+      <h1>提交試教影片</h1>
+      <p>開放後可提交影片，取得教學流程、教師行為與改進方向的分析回饋。</p>
+    </div>
+
+    <div class="workspace">
+      <section class="intake panel" id="intake" aria-labelledby="intake-title">
+        <div class="panel-header">
+          <h2 id="intake-title">上傳表單預覽</h2>
+          <p>請用虛構資料試填。填寫內容留在瀏覽器，不會送出或保存。</p>
+        </div>
+        <form autocomplete="off">
+          <div id="preview-fields"></div>
+          <div class="form-footer">
+            <button type="button" disabled>檢查填寫</button>
+            <p role="status"></p>
+          </div>
+        </form>
+      </section>
+
+      <aside class="requirements panel" id="requirements" aria-labelledby="video-specs">
+        <h2 id="video-specs">影片規格</h2>
+        <dl>
+          <div><dt>檔案格式</dt><dd>MP4 或 MOV</dd></div>
+          <div><dt>解析度</dt><dd>至少 720p</dd></div>
+          <div><dt>單檔大小</dt><dd>最多 1.8 GB</dd></div>
+          <div><dt>影片長度</dt><dd>建議 10–15 分鐘</dd></div>
+        </dl>
+      </aside>
+    </div>
   </main>
 </body>
 </html>
