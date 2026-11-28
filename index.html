@@ -7,6 +7,7 @@
   <meta name="color-scheme" content="light">
   <title>試教影片分析平台</title>
   <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./intake.mjs"></script>
 </head>
 <body>
   <main>
@@ -24,9 +25,18 @@
       <dl>
         <div><dt>檔案格式</dt><dd>MP4 或 MOV</dd></div>
         <div><dt>解析度</dt><dd>至少 720p</dd></div>
-        <div><dt>單檔大小</dt><dd>最多 1.5 GB</dd></div>
+        <div><dt>單檔大小</dt><dd>最多 1.8 GB</dd></div>
         <div><dt>影片長度</dt><dd>建議約 10–15 分鐘</dd></div>
       </dl>
+    </section>
+    <section aria-labelledby="intake-title">
+      <h2 id="intake-title">上傳表單預覽</h2>
+      <p>可用虛構資料試填。此頁只在瀏覽器檢查必填欄位，不會送出或保存資料；以下同意項目是預覽。</p>
+      <form autocomplete="off">
+        <div id="preview-fields"></div>
+        <button type="button" disabled>檢查填寫</button>
+        <p role="status"></p>
+      </form>
     </section>
   </main>
 </body>
