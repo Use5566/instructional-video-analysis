@@ -3,21 +3,19 @@ const fields = `
   <legend>基本資料</legend>
   <div class="intake-grid">
     <label>姓名（必填）<input type="text" required maxlength="80" pattern=".*\\S.*" autocomplete="off"></label>
-    <label>教學領域（必填）<select required>
-      <option value="">請選擇教學領域</option>
-      <option>國語文</option><option>英語文</option><option>數學</option><option>自然科學</option>
-      <option>社會</option><option>生活課程</option><option>藝術</option><option>健康與體育</option>
-      <option>綜合活動</option><option>科技</option><option>其他</option>
+    <label>教材參考版本（必填）<select required>
+      <option value="">請選擇教材參考版本</option>
+      <option>115學年康軒</option><option>115學年翰林</option><option>115學年南一</option>
     </select></label>
-    <label>教學主題／單元（必填）<input type="text" required maxlength="150" pattern=".*\\S.*" autocomplete="off"></label>
-    <label>教學對象／年級（必填）<select required>
-      <option value="">請選擇教學對象</option>
-      <option>國小一年級</option><option>國小二年級</option><option>國小三年級</option>
-      <option>國小四年級</option><option>國小五年級</option><option>國小六年級</option>
-      <option>國中</option><option>高中</option><option>其他／不適用</option>
+    <label>教學主題（必填）<input type="text" placeholder="例：氧氣具有助燃性" required maxlength="150" pattern=".*\\S.*" autocomplete="off"></label>
+    <label>年級（必填）<select required>
+      <option value="">請選擇年級</option>
+      <option>國小三年級</option><option>國小四年級</option>
+      <option>國小五年級</option><option>國小六年級</option>
     </select></label>
   </div>
-  <label>教學情境或補充說明（選填）<textarea rows="3" maxlength="500" placeholder="請勿填寫學生姓名或其他個人資料。"></textarea></label>
+  <label>教學流程或補充說明（選填）<textarea rows="3" maxlength="500" aria-describedby="teaching-notes-hint" placeholder="說明流程有助於 AI 模型精確辨識影片內容。"></textarea></label>
+  <p id="teaching-notes-hint" class="field-note">最多 500 字。請勿填寫姓名、聯絡方式或其他個人資料。</p>
   <p class="field-note">正式收件的聯絡信箱會由 Google 登入帶入。</p>
 </fieldset>
 <fieldset>
