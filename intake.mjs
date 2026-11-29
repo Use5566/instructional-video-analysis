@@ -4,18 +4,18 @@ const fields = `
   <div class="intake-grid">
     <label>姓名（必填）<input type="text" required maxlength="80" pattern=".*\\S.*" autocomplete="off"></label>
     <label>教材參考版本（必填）<select required>
-      <option value="">請選擇教材參考版本</option>
+      <option value="" disabled hidden selected>請選擇教材參考版本</option>
       <option>115學年康軒</option><option>115學年翰林</option><option>115學年南一</option>
     </select></label>
     <label>教學主題（必填）<input type="text" placeholder="例：氧氣具有助燃性" required maxlength="150" pattern=".*\\S.*" autocomplete="off"></label>
     <label>年級（必填）<select required>
-      <option value="">請選擇年級</option>
+      <option value="" disabled hidden selected>請選擇年級</option>
       <option>國小三年級</option><option>國小四年級</option>
       <option>國小五年級</option><option>國小六年級</option>
     </select></label>
   </div>
   <label>教學流程或補充說明（選填）<textarea rows="3" maxlength="500" aria-describedby="teaching-notes-hint" placeholder="說明流程有助於 AI 模型精確辨識影片內容。"></textarea></label>
-  <p id="teaching-notes-hint" class="field-note">最多 500 字。請勿填寫姓名、聯絡方式或其他個人資料。</p>
+  <p id="teaching-notes-hint" class="field-note">最多 500 字。<strong class="privacy-warning">請勿填寫學生姓名、聯絡方式或其他個人資料。</strong></p>
   <p class="field-note">正式收件的聯絡信箱會由 Google 登入帶入。</p>
 </fieldset>
 <fieldset>

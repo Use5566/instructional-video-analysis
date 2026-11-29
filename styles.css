@@ -66,3 +66,4 @@ button:disabled { opacity: .6; cursor: default; }
   .site-bar, main { width: calc(100% - 1.5rem); }
   nav { gap: .2rem .9rem; }
 }
+.privacy-warning { color: #a52330; }
